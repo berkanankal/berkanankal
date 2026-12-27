@@ -6,8 +6,6 @@ I'm a software developer based in Eskişehir, Türkiye, with over four years of 
 
 At Birtech I work on a monitoring and management platform for data centers and critical infrastructure. I recently took its mobile app, Noctua 2, from prototype to release on the [App Store](https://apps.apple.com/us/app/noctua-2/id6830100601) and [Google Play](https://play.google.com/store/apps/details?id=com.birtech.noctua2).
 
-My professional work is in private repositories. The projects here are mostly personal and learning projects from 2021 to 2023.
-
 ## Tech
 
 - **Core:** Angular, TypeScript, JavaScript, React, Next.js, Redux Toolkit
