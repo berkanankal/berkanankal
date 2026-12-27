@@ -1,41 +1,20 @@
-<img src="https://i.imgur.com/l8Zjbpx.gif" width="auto"   />
+<img src="https://i.imgur.com/l8Zjbpx.gif" width="280" align="right" alt="Illustration of a developer at a desk" />
 
-## 📱 Connect with me
-<p align="left">
+# Hi, I'm Berkan
 
-<a></a>
-<a href="mailto:berkan.ankal@outlook.com">![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)</a>
-<a href="https://linkedin.com/in/berkan-ankal">![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)</a>
-<a href="https://twitter.com/berkanankal">![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)</a>
+I'm a software developer based in Eskişehir, Türkiye, with over four years of experience building web and mobile products, mostly with Angular and TypeScript.
 
-  
-</p>
+At Birtech I work on a monitoring and management platform for data centers and critical infrastructure. I recently took its mobile app, Noctua 2, from prototype to release on the [App Store](https://apps.apple.com/us/app/noctua-2/id6830100601) and [Google Play](https://play.google.com/store/apps/details?id=com.birtech.noctua2).
 
-## 💻 Tech Stack
-<p align="left"> 
-  
-<a href="https://www.w3schools.com/html">![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)</a>
-<a href="https://www.w3schools.com/css">![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)</a>
-<a href="https://getbootstrap.com">![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)</a>
-<a href="https://mui.com/">![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)</a>
-<a href="https://tailwindcss.com/">![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)</a>
-<a href="https://reactjs.org/">![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)</a>
-<a href="https://redux.js.org/">![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)</a>
-<a href="https://nextjs.org/">![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)</a>
-<a href="https://angular.io/">![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)</a>
-<a href="https://www.typescriptlang.org/">![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)</a>
-<a href="https://reactnative.dev/">![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)</a>
-<a href="https://ionicframework.com/">![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)</a>
-<a href="https://firebase.google.com/">![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)</a>
-<a href="https://nodejs.org">![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)</a>
-<a href="https://expressjs.com/">![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)</a>
-<a href="https://www.mongodb.com/">![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)</a>
-<a href="https://www.microsoft.com/en-us/sql-server">![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)</a>
-</p>
+My professional work is in private repositories. The projects here are mostly personal and learning projects from 2021 to 2023.
 
----
+## Tech
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=berkanankal&show_icons=true&locale=en&theme=gotham" alt="berkanankal" /></p>
+- **Core:** Angular, TypeScript, JavaScript, React, Next.js, Redux Toolkit
+- **Mobile:** Capacitor, Ionic, React Native
+- **UI and testing:** Tailwind CSS, Bootstrap, Material UI, Jasmine, Karma, Vitest
+- **Also worked with:** Node.js, Express.js, MongoDB, SQL, Firebase
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=berkanankal&theme=gotham" alt="berkanankal" /></p>
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/berkanankal) | [Email](mailto:berkan.ankal@outlook.com) | [Website](https://berkanankal.com)
