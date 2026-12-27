@@ -1,6 +1,6 @@
 # Hi, I'm Berkan
 
-<img src="https://i.imgur.com/l8Zjbpxh.jpg" width="200" align="right" alt="Illustration of a developer at a desk" />
+<img src="https://i.imgur.com/l8Zjbpx.gif" width="215" align="right" alt="Illustration of a developer at a desk" />
 
 I'm a software developer based in Eskişehir, Türkiye, with over four years of experience building web and mobile products, mostly with Angular and TypeScript.
 
